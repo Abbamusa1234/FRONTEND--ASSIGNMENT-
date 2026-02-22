@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Mayor Hub Global Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+
+        }
+        
+        .logo h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            color: #ecf0f1;
+        }
+
+        .logo span {
+            margin-left: 10px;
+            font-size: 0.9rem;
+            color: #bdc3c7;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a.active {
+            background: #e74c3c;
+            color: white;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 80px auto 0;
+            padding: 40px 20px;
+            min-height: calc(100vh - 160px);
+        }
+
+        .hero {
+            background: linear-gradient(45deg, #3498db, #8e44ad);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+            border-radius: 15px;
+            margin-bottom: 60px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e74c3c;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .business-tags {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            padding: 8px 16px;
+            background: #34495e;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 10px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+ 
+                <h1>Abba Neymar Stk</h1>
+                <span>Global Services</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Welcome to Abba Neymar Stk Global Services</h2>
+            
+            <p>Your trusted partner in technology, real estate, training, and agricultural services</p>
+            <a href="contact.html" class="btn">Get In Touch</a>
+        </section>
+
+        <!-- Features Grid -->
+        <section>
+            <h2 style="text-align: center; margin-bottom: 40px; color: #2c3e50;">Our Business Sectors</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>📱 Technology</h3>
+                    <p>Latest iPhones and premium gadgets with warranty and excellent customer support</p>
+                </div>
+                <div class="card">
+                    <h3>🏠 Real Estate</h3>
+                    <p>Comprehensive property solutions and real estate investment opportunities</p>
+                </div>
+                <div class="card">
+                    <h3>🎓 Training</h3>
+                    <p>Professional marketing and business training programs for career growth</p>
+                </div>
+                <div class="card">
+                    <h3>🌱 Farming</h3>
+                    <p>Modern agricultural services and farming solutions for sustainable growth</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section style="background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); margin-top: 60px;">
+            <div class="grid">
+                <div style="text-align: center;">
+                    <h3 style="color: #e74c3c; font-size: 2.5rem; margin-bottom: 10px;">3,000+</h3>
+                    <p style="color: #7f8c8d; font-weight: bold;">iPhones Sold</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3 style="color: #e74c3c; font-size: 2.5rem; margin-bottom: 10px;">2017</h3>
+                    <p style="color: #7f8c8d; font-weight: bold;">Founded</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3 style="color: #e74c3c; font-size: 2.5rem; margin-bottom: 10px;">5+</h3>
+                    <p style="color: #7f8c8d; font-weight: bold;">Business Sectors</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p style="font-size: 1.2rem; margin-bottom: 20px;">Abba Neymar Stk Services Limited</p>
+            <p style="color: #bdc3c7; margin-bottom: 20px;">Diversified Excellence Since 2024</p>
+            <div class="business-tags">
+                <span class="tag">Technology</span>
+                <span class="tag">Real Estate</span>
+                <span class="tag">Training</span>
+                <span class="tag">Entertainment</span>
+                <span class="tag">Farming</span>
+            </div>
+            <p style="color: #95a5a6; margin-top: 20px;">&copy; 2026 Abba Neymar Stk Global Services Limited. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for home page
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Mayor Hub Global Services - Home Page loaded');
+        });
+    </script>
+</body>
+</html>

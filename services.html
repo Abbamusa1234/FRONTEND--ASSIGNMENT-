@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services -Abba Neymar Stk Global Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            color: #ecf0f1;
+        }
+
+        .logo span {
+            margin-left: 10px;
+            font-size: 0.9rem;
+            color: #bdc3c7;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover, nav a.active {
+            background: #e74c3c;
+            color: white;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 80px auto 0;
+            padding: 40px 20px;
+            min-height: calc(100vh - 160px);
+        }
+
+        .btn {
+            display: inline-block;
+            background: #e74c3c;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .service-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 4px solid #3498db;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            background: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .business-tags {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            padding: 8px 16px;
+            background: #34495e;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 10px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Abba Neymar Stk</h1>
+                <span>Global Services</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section style="background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+            <h2 style="color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 10px;">Our Services</h2>
+            <p style="color: #7f8c8d; margin-bottom: 30px;">Comprehensive solutions across multiple business sectors to meet your diverse needs.</p>
+            
+            <div class="grid">
+                <!-- Real Estate -->
+                <div class="service-card" style="border-left-color: #3498db;">
+                    <h3 style="color: #2c3e50; margin-top: 0;">🏠 Real Estate Services</h3>
+                    <p>Comprehensive real estate solutions including:</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li style="margin-bottom: 8px;">Property sales and acquisitions</li>
+                        <li style="margin-bottom: 8px;">Real estate investment consulting</li>
+                        <li style="margin-bottom: 8px;">Property management services</li>
+                        <li>Rental and lease agreements</li>
+                    </ul>
+                </div>
+                
+                <!-- Training -->
+                <div class="service-card" style="border-left-color: #e74c3c;">
+                    <h3 style="color: #2c3e50; margin-top: 0;">🎓 Marketing & Training</h3>
+                    <p>Professional development and marketing services:</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li style="margin-bottom: 8px;">Business marketing strategies</li>
+                        <li style="margin-bottom: 8px;">Professional training programs</li>
+                        <li style="margin-bottom: 8px;">Team development workshops</li>
+                        <li>Digital marketing solutions</li>
+                    </ul>
+                </div>
+                
+                <!-- Studio -->
+                <div class="service-card" style="border-left-color: #2ecc71;">
+                    <h3 style="color: #2c3e50; margin-top: 0;">🎵 Entertainment Studio</h3>
+                    <p>State-of-the-art studio services for creative projects:</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li style="margin-bottom: 8px;">Music recording and production</li>
+                        <li style="margin-bottom: 8px;">Video recording and editing</li>
+                        <li style="margin-bottom: 8px;">Content creation services</li>
+                        <li>Audio-visual production</li>
+                    </ul>
+                </div>
+                
+                <!-- Farming -->
+                <div class="service-card" style="border-left-color: #f39c12;">
+                    <h3 style="color: #2c3e50; margin-top: 0;">🌱 Farming Services</h3>
+                    <p>Modern agricultural and farming solutions:</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li style="margin-bottom: 8px;">Agricultural consulting</li>
+                        <li style="margin-bottom: 8px;">Farm setup and management</li>
+                        <li style="margin-bottom: 8px;">Crop production services</li>
+                        <li>Agricultural investment opportunities</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div style="background: linear-gradient(45deg, #2c3e50, #34495e); color: white; padding: 40px; border-radius: 10px; text-align: center; margin-top: 40px;">
+                <h3 style="margin-bottom: 20px;">Ready to Get Started?</h3>
+                <p style="margin-bottom: 25px; opacity: 0.9;">Contact us today to discuss how we can help you with our comprehensive services.</p>
+                <a href="contact.html" class="btn" style="background: #e74c3c;">Get In Touch</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p style="font-size: 1.2rem; margin-bottom: 20px;">Abba Neymar Stk Global Services Limited</p>
+            <p style="color: #bdc3c7; margin-bottom: 20px;">Diversified Excellence Since 2017</p>
+            <div class="business-tags">
+                <span class="tag">Technology</span>
+                <span class="tag">Real Estate</span>
+                <span class="tag">Training</span>
+                <span class="tag">Entertainment</span>
+                <span class="tag">Farming</span>
+            </div>
+            <p style="color: #95a5a6; margin-top: 20px;">&copy; 2024 Abba Neymar Stk Global Services Limited. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Mayor Hub Global Services - Services Page loaded');
+        });
+    </script>
+</body>
+</html>
